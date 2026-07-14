@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>The Wedding Journal — Ana &amp; Isaque</title>
+<link rel="icon" href="assets/icons/favicon.svg" type="image/svg+xml" />
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;0,700;1,500&family=Jost:wght@300;400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+
+  <!-- Toast container -->
+  <div id="toast-root" class="toast-root" aria-live="polite"></div>
+
+  <!-- Modal root -->
+  <div id="modal-root"></div>
+
+  <!-- LOGIN SCREEN -->
+  <section id="login-screen" class="login-screen">
+    <div class="login-bg-monogram" aria-hidden="true">A&amp;I</div>
+    <div class="login-card">
+      <div class="brand">
+        <div class="monogram-seal">A&amp;I</div>
+        <h1 class="brand-title">The Wedding Journal</h1>
+        <p class="brand-sub">um diário privado, feito a dois</p>
+      </div>
+
+      <div id="profile-select" class="profile-select">
+        <button class="profile-btn" data-user="Ana">
+          <span class="profile-avatar">A</span>
+          <span class="profile-name">Ana</span>
+        </button>
+        <button class="profile-btn" data-user="Isaque">
+          <span class="profile-avatar">I</span>
+          <span class="profile-name">Isaque</span>
+        </button>
+      </div>
+
+      <form id="login-form" class="login-form hidden">
+        <p class="login-as">Entrando como <strong id="login-as-name"></strong></p>
+        <label class="field">
+          <span>Senha</span>
+          <input type="password" id="login-password" placeholder="Digite sua senha" autocomplete="current-password" required />
+        </label>
+        <p class="field-hint" id="login-hint"></p>
+        <div class="login-actions">
+          <button type="button" id="login-back" class="btn btn-ghost">Voltar</button>
+          <button type="submit" class="btn btn-primary">Entrar</button>
+        </div>
+      </form>
+
+      <p class="login-footnote">Um espaço só nosso — Ana &amp; Isaque</p>
+    </div>
+  </section>
+
+  <!-- APP SHELL -->
+  <div id="app-shell" class="app-shell hidden">
+    <div id="navbar-root"></div>
+    <main id="app-content" class="app-content"></main>
+  </div>
+
+  <script type="module" src="js/app.js"></script>
+</body>
+</html>
